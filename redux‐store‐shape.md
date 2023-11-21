@@ -1,4 +1,5 @@
-```store = {
+```js
+store = {
   session: { user: null },
   spots: {
     // be sure to normalize your spot data
@@ -144,5 +145,5 @@
       },
     },
   },
-};
-``` js
+}; 
+```
